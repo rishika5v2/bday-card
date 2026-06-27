@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1.0">
+        <title>Goushii's bdayyy</title>
+        <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="sparkles">
+            <span>✨</span>
+            <span>💜</span>
+            <span>✨</span>
+            <span>🌸</span>
+            <span>✨</span>
+        </div>
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Happiest Birthdayyy Goushiyaaaa 💜💜💜</h1>
+                <p>Cheers to 19 years of making the world brighter. 🌸💜</p>
+                <p class="age">✨ Chapter 19 begins ✨</p>
+
+            </div>
+            <img src="images/hero.jpeg" alt="Goushiya's photo">
+        </section>
+        <section class="memories">
+            <h2>Our Favorite Memories 📸</h2>
+            <p>A few snapshots of the laughter, chaos, and beautiful memories we've shared together. 📸💜</p>
+            <div class="memories-content">
+                <img src="images/c1.jpeg" alt="Memory 1">
+                <img src="images/c2.png" alt="Memory 2">
+                <img src="images/c3.jpeg" alt="Memory 3">
+                <img src="images/c4.jpeg" alt="Memory 4">
+            </div>
+        </section>
+        <section class="cheeks">
+            <div class="cheek-card">
+                <h3>🥰 The Cutest Cheeks Ever</h3>
+                <p>Honestly, your chubby cheeks deserve their own fan club. 💜</p>
+            </div>
+            <img src="images/cheek.jpeg" alt="Cute photo of Goushiya">
+        </section>
+        <section class="cards">
+            <h2>Reasons why you are amazing 💜</h2>
+            <p>A few things that make you the wonderful person you are ✨</p>
+            <div class="card-content">
+                <div class="card">
+                    <h3>✨ Beautiful Soul</h3>
+                    <p>Your kindness makes the world a little brighter.</p>
+                </div>
+                <div class="card">
+                    <h3>🤗 My Safe Place</h3>
+                    <p>Talking to you always feels comforting, no matter what kind of day I'm having.</p>
+                </div>
+                <div class="card">
+                    <h3>🌸 Funny</h3>
+                    <p>You make even the boring days fun.</p>
+                </div>
+                <div class="card">
+                    <h3>🫶 One of My Favorite People</h3>
+                    <p>Life became so much happier after you became a part of it.</p>
+                </div>
+            </div>
+        </section>
+        <section class="letter">
+            <h2>A Little Letter For Youuu 💌</h2>
+            <div class="letter-content">
+            <p>Happy 19th Birthday, Goushiya! 💜</p>
+            <p>I truly hope this year brings you closer to every dream you've been working for. You deserve all the happiness, success, and beautiful things life has to offer.</p>
+            <p>And on the days when you feel unmotivated, tired, or like you're not doing enough, I hope you come back to this page and read it again. I want you to remember how capable, kind, and amazing you are. Don't give up on the dreams you've set for yourself, because I know you can achieve every single one of them.</p>
+            <p>No matter how difficult things get, keep believing in yourself—because I will always be cheering for you. 🌸✨</p>
+            <p>And here's a random reminder: never stop smiling, because your smile (and those adorable chubby cheeks!) make people around you happier than you realize. 💜🌸</p>
+            </div>
+        </section>
+        <section class="surprise">
+            <button id="surprise-btn">Open Your Surprise 🎁</button>
+            <div class="surprise-message" id="surprise-msg">
+                <p>
+                    Surprise! 💜<br><br>
+                    Thank you for being one of my favorite people.
+                    I hope your 19th year is filled with happiness,
+                    success, endless smiles, and everything you've
+                    been dreaming of. Never stop believing in yourself,
+                    because you are capable of amazing things. 🌸✨
+                </p>
+                <p>🎵 A little song for your special day 🎵</p>
+
+                <audio id="bday-song" controls>
+                    <source src="music/song.mpeg" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+        <footer>
+            <p>💜 For the girl with the cutest cheeks and the kindest heart 💜</p>
+            <p>Made with love and lots of memories by SaiRishika ✨</p>
+        </footer class="end">
+        <script>
+        const button = document.getElementById("surprise-btn");
+        const message = document.getElementById("surprise-msg");
+        const song = document.getElementById("bday-song");
+         button.addEventListener("click", () => {
+    message.style.display = "block";
+
+    song.currentTime = 0;
+    song.play().catch(err => {
+        console.log("Audio couldn't autoplay:", err);
+    });
+
+    button.disabled = true;
+    button.innerText = "Surprise Opened 💜";
+}); 
+        </script>
+    </body>
+</html>
